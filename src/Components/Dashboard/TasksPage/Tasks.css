@@ -1,0 +1,342 @@
+:root {
+    --text-bg-white: #F9F6EE;
+    --text-bg-black: #28282B;
+    --text-bg-red: #FF3131;
+    --text-bg-blue: #2c96ff;
+    --text-bg-green: #32CD32;
+    --box-shadow: var(--text-bg-black) 0px 5px 15px;
+}
+
+.taskContainer {
+    max-height: 500px;
+    color: var(--text-bg-black);
+}
+
+.taskTypeTitle {
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+
+.taskTypeTitle h1 {
+    font-size: 2.3rem;
+}
+
+.taskTypeTitle .highlight {
+    color: var(--text-bg-blue);
+}
+
+.taskTypeTitle .count {
+    padding: 5px 10px;
+    border:  1px solid #ddd;
+    background-color: #ddd;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    color: var(--text-bg-black);
+}
+
+.searchField {
+    width: 100%;
+    margin: 5px 0;
+}
+
+.searchField input {
+    width: 50%;
+    height: 30px;
+    font-size: 0.8rem;
+    border: 1px solid var(--text-bg-black);
+    border-radius: 8px;
+    padding: 6px;
+}
+
+.searchField input:focus {
+    outline: none !important;
+    border: 2px solid var(--text-bg-blue);
+}
+
+.tasksField {
+    width: 100%;
+    height: 400px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 12px;
+    overflow: auto;
+}
+
+
+.taskBox {
+    width: 220px;
+    height: 220px;
+    border: 1px solid #ddd;
+    box-shadow: var(--box-shadow);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.taskName {
+    padding: 3px;
+    border-bottom: 1px solid var(--text-bg-black);
+}
+
+.taskName h3 {
+    font-size: 1.5rem;
+}
+
+.taskDate {
+    font-size: 0.9rem;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btns button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: var(--text-bg-white);
+    cursor: pointer;
+}
+
+.btns button:hover {
+    filter: brightness(90%);
+}
+
+.markAsDone {
+    background-color: var(--text-bg-green);  
+}
+
+.deleteTask {
+    background-color: var(--text-bg-red);
+}
+
+
+@keyframes spin {
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* Tablet-1 */
+@media only screen and (max-width: 992px) {
+    
+    .taskTypeTitle h1 {
+        font-size: 2.2rem;
+    }
+    
+    .tasksField {
+        height: 450px;
+        padding: 15px;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 0 5px;
+    }
+    
+    
+    .taskBox {
+        width: 190px;
+        height: 180px;
+        padding: 10px;
+    }
+    
+    .taskName {
+        font-size: 1rem;
+    }
+    
+    .taskDate {
+        font-size: 0.9rem;
+    }
+}
+
+/* Tablet-2 */
+@media only screen and (max-width: 768px) {
+    .taskTypeTitle {
+        justify-content: start;
+        gap: 10px;
+    }
+    
+    .taskTypeTitle h1 {
+        font-size: 2rem;
+    }
+   
+    .taskTypeTitle .count {
+        font-size: 1rem;
+    }
+    
+    .tasksField {
+        width: 100%;
+        padding: 15px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 10px;
+    }
+    
+    
+    .taskBox {
+        width: 190px;
+        height: 190px;
+        padding: 10px;
+    }
+    
+    .taskName h3 {
+        font-size: 1rem;
+    }
+    
+    .taskDate {
+        font-size: 0.8rem;
+    }
+    
+    .btns button {
+        width: 25px;
+        height: 25px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile Large */
+@media only screen and (max-width: 678px) {
+    .taskTypeTitle {
+        justify-content: start;
+    }
+    
+    .taskTypeTitle h1 {
+        font-size: 1.7rem;
+    }
+   
+    .taskTypeTitle .count {
+        font-size: 0.8rem;
+    }
+    
+    .tasksField {
+        width: 100%;
+        padding: 15px;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 0 10px;
+    }
+    
+    
+    .taskBox {
+        width: 150px;
+        height: 150px;
+        padding: 10px;
+    }
+    
+    .taskName h3 {
+        font-size: 1rem;
+    }
+    
+    .taskDate {
+        font-size: 0.8rem;
+    }
+    
+    .btns button {
+        width: 25px;
+        height: 25px;
+        font-size: 0.9rem;
+    }
+
+    .searchField input {
+        height: 28px;
+    }
+
+}
+
+/* Mobile Medium */
+@media only screen and (max-width: 576px) {
+    .taskTypeTitle {
+        justify-content: start;
+    }
+    
+    .taskTypeTitle h1 {
+        font-size: 1.5rem;
+    }
+   
+    .taskTypeTitle .count {
+        font-size: 0.7rem;
+    }
+    
+    .tasksField {
+        width: 100%;
+        padding: 8px;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 0 8px;
+    }
+    
+    
+    .taskBox {
+        width: 170px;
+        height: 170px;
+        padding: 10px;
+    }
+    
+    .taskName h3 {
+        font-size: 1rem;
+    }
+    
+    .taskDate {
+        font-size: 0.7rem;
+    }
+    
+    .btns button {
+        width: 25px;
+        height: 25px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Mobile Small */
+@media only screen and (max-width: 400px) {
+    
+    .taskTypeTitle h1 {
+        font-size: 1.3rem;
+        margin-bottom: 5px;
+    }
+   
+    .taskTypeTitle .count {
+        font-size: 0.7rem;
+        margin-bottom: 5px;
+    }
+    
+    .tasksField {
+        width: 260px;
+        padding: 8px;
+        grid-template-columns: repeat(1, 1fr);
+        grid-gap: 5px 8px;
+    }
+    
+    
+    .taskBox {
+        width: 100%;
+        height: 140px;
+        max-height: 200px;
+        padding: 8px;
+    }
+    
+    .taskName h3 {
+        font-size: 1.1rem;
+    }
+    
+    .taskDate {
+        font-size: 0.8rem;
+    }
+    
+    .btns button {
+        width: 25px;
+        height: 25px;
+        font-size: 0.8rem;
+    }
+
+    .searchField input {
+        height: 25px;
+        font-size: 0.7rem;
+    }
+}

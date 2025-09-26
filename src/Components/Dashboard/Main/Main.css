@@ -1,0 +1,486 @@
+:root {
+    --text-bg-white: #F9F6EE;
+    --text-bg-black: #28282B;
+    --text-bg-red: #FF3131;
+    --text-bg-blue: #2c96ff;
+    --text-bg-green: #32CD32;
+    --text-bg-yellow: #FFBF00;
+    --box-shadow: var(--text-bg-black) 0px 5px 15px;
+}
+
+.mainContainer {
+    width: 100%;
+    height: 100vh;
+}
+
+.header {
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 12px 18px #ddd;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    color: var(--text-bg-black);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-size: 2.2rem;
+}
+
+.logo span {
+    color: var(--text-bg-blue);
+}
+
+.dashboard {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navigationBar {
+    width: 68px;
+    height: 600px;
+    background-color: var(--text-bg-black);
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: var(--box-shadow);
+    color: var(--text-bg-white);
+    overflow: hidden;
+    transition: width 0.7s ease;
+}
+
+.user {
+    color: var(--text-bg-blue);
+}
+
+.taskTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+}
+
+.taskTitle i {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.taskBar {
+    width: 100%;
+    display: grid;
+    margin-top: 20px;
+}
+
+.taskBar button {
+    width: 45px;
+    height: 50px;
+    margin: 5px 0;
+    text-align: left;
+    padding: 0 12px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    cursor: pointer;
+    background-color: var(--text-bg-white);
+    border: none;
+    color: var(--text-bg-black);
+    border-radius: 12px;
+}
+
+.taskBar button .btnText {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 30px;
+}
+
+.taskBar button p {
+    padding: 5px 8px;
+    border: 1px solid #ddd;
+    color: var(--text-bg-white);
+    border-radius: 8px;
+}
+
+.today {
+    background-color: var(--text-bg-green);   
+}
+
+.upcoming {
+    background-color: var(--text-bg-yellow);
+}
+
+.all {
+    background-color: var(--text-bg-blue);
+}
+
+.missed {
+    background-color: var(--text-bg-red);
+}
+
+.taskBar button i {
+    font-size: 1.3rem;
+}
+
+.taskBar button:hover {
+    filter: brightness(90%)
+}
+
+.dashboardContent {
+    width: 70%;
+    height: 600px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    box-shadow: var(--box-shadow);
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+}
+
+.loader {
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.55);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    transition: 0.5s ease;
+}
+
+.loader .spinner {
+    width: 100px;
+    height: 100px;
+    border: 12px solid var(--text-bg-white);
+    border-top-color: var(--text-bg-blue);
+    border-radius: 50%;
+    animation: spin 1.5s infinite linear;
+}
+
+@keyframes spin {
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* Tablet-1 */
+@media only screen and (max-width: 992px) { 
+    
+    .logo h1 {
+        font-size: 2rem;
+    }
+
+    .logo img {
+        width: 75px;
+        height: 75px;
+    }
+    
+    .user {
+        color: var(--text-bg-blue);
+    }
+    
+    .taskTitle i {
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+    
+    .taskBar button .btnText {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 30px;
+    }
+    
+    .taskBar button p {
+        font-size: 0.9rem;
+    }
+    
+    .taskBar button i {
+        font-size: 1.2rem;
+    }
+    
+}
+
+/* Tablet-2 */
+@media only screen and (max-width: 768px) {
+    .header {
+        padding: 15px;
+        display: flex;
+    }
+
+    
+    .logo h1 {
+        font-size: 1.8rem;
+    }
+
+    .logo img {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .dashboard {
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .navigationBar {
+        width: 68px;
+        height: 550px;
+        padding: 10px;
+    }
+
+    .userGreeting {
+        font-size: 1.3rem
+    }
+    
+    .taskTitle h2 {
+        font-size: 1.1rem;
+    }
+    
+    .taskTitle i {
+        font-size: 1.3rem;
+    }
+    
+    .taskBar {
+        margin-top: 15px;
+    }
+    
+    .taskBar button {
+        height: 45px;
+        padding: 0 14px;
+        font-size: 1rem;
+        font-size: 0.8rem;  
+    }
+    
+    
+    .taskBar button i {
+        font-size: 1.1rem;
+    }
+    
+    .dashboardContent {
+        height: 550px;
+        padding: 15px;
+    }
+    
+}
+
+/* Mobile-Large */
+@media only screen and (max-width: 678px) {
+    .header {
+        padding: 12px;
+    }
+    
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .logo h1 {
+        font-size: 1.6rem;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .dashboard {
+        padding: 12px;
+        gap: 10px;
+    }
+    
+    .navigationBar {
+        height: 550px;
+        padding: 10px;
+    }
+    
+    .taskTitle {
+        display: none;
+    }
+    
+    .taskBar {
+        margin-top: 10px;
+    }
+    
+    .taskBar button {
+        position: relative;
+        padding: 0 13px;
+    }
+    
+    .taskBar button i {
+        font-size: 1.1rem;
+    }
+
+    .taskBar button p {
+        position: absolute;
+        top: -5px;
+        right: -10px;
+        border-radius: 50%;
+        padding: 3px 8px;
+        font-size: 0.7rem;
+    }
+    
+    .dashboardContent {
+        width: 90%;
+        height: 550px;
+        border: 1px solid;
+        padding: 20px;
+        border: 1px solid #ddd;
+        box-shadow: var(--box-shadow);
+        border-radius: 20px;
+    }
+}
+
+/* Mobile-Medium */
+@media only screen and (max-width: 576px) {
+    .header {
+        padding: 12px;
+    }
+    
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .logo h1 {
+        font-size: 1.6rem;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .dashboard {
+        padding: 12px;
+        gap: 10px;
+    }
+    
+    .navigationBar {
+        height: 550px;
+        padding: 10px;
+    }
+    
+    .taskTitle {
+        display: none;
+    }
+    
+    .taskBar {
+        margin-top: 10px;
+    }
+    
+    .taskBar button {
+        width: 50px;
+        padding: 0 13px;
+    }
+    
+    .taskBar button i {
+        font-size: 1.1rem;
+    }
+
+    .taskBar button p {
+        position: absolute;
+        top: -5px;
+        right: -10px;
+        border-radius: 50%;
+        padding: 3px 8px;
+        font-size: 0.7rem;
+    }
+    
+    .dashboardContent {
+        width: 85%;
+        height: 550px;
+        border: 1px solid;
+        padding: 20px;
+        border: 1px solid #ddd;
+        box-shadow: var(--box-shadow);
+        border-radius: 20px;
+    }
+
+    .loader .spinner {
+        width: 80px;
+        height: 80px;
+        border-width: 10px;
+    }
+}
+
+/* Mobile-Small */
+@media only screen and (max-width: 400px) {
+    .header {
+        padding: 12px;
+    }
+    
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .dashboard {
+        padding: 12px;
+        gap: 10px;
+    }
+    
+    .navigationBar {
+        height: 550px;
+        padding: 10px;
+    }
+    
+    .taskTitle {
+        display: none;
+    }
+    
+    .taskBar {
+        margin-top: 10px;
+    }
+    
+    .taskBar button {
+        padding: 0 14px;
+    }
+    
+    .taskBar button i {
+        font-size: 1rem;
+    }
+
+    .taskBar button p {
+        position: absolute;
+        top: -5px;
+        right: -7px;
+        border-radius: 50%;
+        padding: 2px 7px;
+        font-size: 0.6rem;
+    }
+    
+    .dashboardContent {
+        width: 80%;
+        height: 550px;
+        border: 1px solid;
+        padding: 20px;
+        border: 1px solid #ddd;
+        box-shadow: var(--box-shadow);
+        border-radius: 20px;
+    }
+
+}

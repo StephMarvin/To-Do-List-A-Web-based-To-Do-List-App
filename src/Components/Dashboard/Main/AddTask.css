@@ -1,0 +1,143 @@
+:root {
+    --text-bg-white: #F9F6EE;
+    --text-bg-black: #28282B;
+    --text-bg-red: #FF3131;
+    --text-bg-blue: #2c96ff;
+    --text-bg-green: #32CD32;
+    --box-shadow: var(--text-bg-black) 0px 5px 15px;
+}
+
+.modal {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: grid;
+    place-items: center;
+    z-index: 2;
+}
+
+.modalField {
+    width: 500px;
+    background-color: var(--text-bg-white);
+    border-radius: 20px;
+    color: var(--text-bg-black);
+    padding: 20px;
+}
+
+.modalTitle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.modalTitle span {
+    font-size: 1.8rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.modalForm {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.modalInput {
+    width: 100%;
+    display: grid;
+    margin-bottom: 12px;
+}
+
+.modalInput input {
+    width: 100%;
+    height: 30px;
+    margin-top: 2px;
+    font-size: 0.8rem;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid var(--text-bg-black);
+}
+
+.modalInput input:focus {
+    outline: none !important;
+    border: 2px solid #2c96ff;
+}
+
+.modalInput button {
+    height: 35px;
+    background-color: var(--text-bg-blue);
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: var(--text-bg-white);
+    cursor: pointer;
+}
+
+/* Mobile Medium */
+@media only screen and (max-width: 576px) {
+    .modalField {
+        width: 400px;
+        padding: 15px;
+    }
+    
+    .modalTitle h1 {
+        font-size: 1.5rem;
+    }
+
+    .modalTitle span {
+        font-size: 1.5rem;
+    }
+    
+    .modalInput {
+        margin-bottom: 10px;
+    }
+    
+    .modalInput input {
+        font-size: 0.7rem;
+    }
+
+    .modalInput label {
+        font-size: 0.9rem;
+    }
+    
+    .modalInput button {
+        height: 30px;
+        font-size: 0.7rem;
+    }    
+}
+
+/* Mobile Small */
+@media only screen and (max-width: 400px) {
+    .modalField {
+        width: 300px;
+        padding: 12px;
+    }
+    
+    .modalTitle h1 {
+        font-size: 1.3rem;
+    }
+
+    .modalTitle span {
+        font-size: 1.3rem;
+    }
+    
+    .modalInput {
+        margin-bottom: 10px;
+    }
+    
+    .modalInput input {
+        height: 25px;
+        font-size: 0.7rem;
+    }
+
+    .modalInput label {
+        font-size: 0.8rem;
+    }
+    
+    .modalInput button {
+        height: 27px;
+        font-size: 0.7rem;
+    }    
+}

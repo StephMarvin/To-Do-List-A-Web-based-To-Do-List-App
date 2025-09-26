@@ -1,0 +1,522 @@
+:root {
+    --text-bg-white: #F9F6EE;
+    --text-bg-black: #28282B;
+    --text-bg-red: #FF3131;
+    --text-bg-blue: #2c96ff;
+    --text-bg-green: #32CD32;
+    --box-shadow: var(--text-bg-black) 0px 5px 15px;
+}
+
+.loginContainer {
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+.loginForm {
+    width: 600px;
+    padding: 25px;
+    border: 1px solid;
+    color: var(--text-bg-black);
+    box-shadow: var(--box-shadow);
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+}
+
+.welcomeText p {
+    font-size: 1rem;
+}
+
+.login {
+    width: 100%;
+    padding: 5px 20px;
+}
+
+.loginText p {
+    font-size: 1rem;
+}
+
+form {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.inputField {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin: 8px 0;
+    opacity: 1;
+    visibility: visible;
+    transition: display 0.5s ease-in-out, opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+
+.inputField input, .inputField select {
+    width: 50%;
+    font-size: 0.8rem;
+    padding: 5px;
+    height: 35px;
+    border: 1px solid var(--text-bg-black);
+    border-radius: 5px;
+    color: var(--text-bg-black);
+}
+
+.inputField input:focus {
+    outline: none !important;
+    border: 2px solid var(--text-bg-blue);
+}
+
+.inputField .showPassword {
+    width: 50%;
+}
+
+.showPassword label {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 1rem;
+}
+
+.showPassword label input[type=checkbox] {
+    width: 15px;
+    height: 15px;
+}
+
+.inputField button {
+    width: 100%;
+    height: 35px;
+    font-size: 1rem;
+    border: none;
+    background-color: var(--text-bg-blue);
+    color: var(--text-bg-white);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.inputField button:hover {
+    filter: brightness(90%);
+}
+
+.registerLink {
+    width: 100%;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.registerLink span {
+    color: var(--text-bg-blue);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.registerLink span:hover {
+    text-decoration: underline;
+}
+
+.loader {
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.55);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    transition: 0.5s ease;
+    z-index: 3;
+}
+
+.error-msg {
+    font-size: 0.9rem;
+    color: var(--text-bg-red);
+}
+
+.loader .spinner {
+    width: 100px;
+    height: 100px;
+    border: 12px solid var(--text-bg-white);
+    border-top-color: var(--text-bg-blue);
+    border-radius: 50%;
+    animation: spin 1.5s infinite linear;
+}
+
+.successMsg {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease-in-out, visiblity 0.5s ease-in-out;
+    z-index: 4;
+}
+
+.successMsg h1 {
+    background-color: var(--text-bg-green);
+    color: var(--text-bg-white);
+    padding: 30px 30px;
+    font-size: 1.3rem;
+    border-radius: 12px;
+}
+
+@keyframes spin {
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* Tablet-1 */
+@media only screen and (max-width: 992px) { 
+    .loginForm {
+        width: 600px;
+    }
+    
+    .title {
+        justify-content: start;
+        gap: 15px;
+        padding: 0 20px;
+    }
+    
+    .loginText p {
+        font-size: 0.9rem;
+    }
+    
+    .inputField input, .inputField select {
+        font-size: 0.8rem;
+        height: 30px;
+    }
+    
+    .inputField .showPassword {
+        width: 50%;
+    }
+    
+    .showPassword label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.8rem;
+    }
+    
+    .inputField button {
+        height: 30px;
+        font-size: 0.8rem;
+    }
+    
+    .registerLink {
+        font-size: 0.8rem;
+    }
+
+    .error-msg {
+        font-size: 0.8rem;
+    }
+
+    .successMsg h1 {
+        padding: 28px;
+    }
+}
+
+/* Tablet-2 */
+@media only screen and (max-width: 768px) {
+    .loginForm {
+        width: 650px;
+    }
+    
+    .title {
+        justify-content: start;
+        gap: 15px;
+        padding: 0 20px;
+    }
+
+    .title p {
+        font-size: 1rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    .loginText p {
+        font-size: 1rem;
+    }
+    
+    .inputField input, .inputField select {
+        font-size: 0.8rem;
+        height: 30px;
+    }
+    
+    .inputField .showPassword {
+        width: 50%;
+        margin: 5px 0;
+    }
+    
+    .showPassword label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.8rem;
+    }
+    
+    .inputField button {
+        height: 33px;
+        font-size: 0.9rem;
+    }
+    
+    .registerLink {
+        font-size: 0.9rem;
+    }
+
+    .error-msg {
+        font-size: 0.8rem;
+    }
+
+    .successMsg h1 {
+        padding: 26px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Mobile-Large */
+@media only screen and (max-width: 678px) {
+    .loginForm {
+        width: 650px;
+    }
+    
+    .title {
+        justify-content: start;
+        gap: 12px;
+        padding: 0 20px;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .title p {
+        font-size: 0.9rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .loginText p {
+        font-size: 0.9rem;
+    }
+
+    .inputField {
+        flex-direction: column;
+    }
+    
+    .inputField input, .inputField select {
+        width: 100%;
+        font-size: 0.9rem;
+        height: 30px;
+    }
+    
+    .inputField .showPassword {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .showPassword label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.8rem;
+    }
+    
+    .inputField button {
+        height: 33px;
+        font-size: 0.9rem;
+    }
+    
+    .registerLink {
+        font-size: 0.9rem;
+    }
+
+    .error-msg {
+        font-size: 0.8rem;
+    }
+
+    .successMsg h1 {
+        padding: 24px;
+        font-size: 1.2rem;
+    }
+}
+
+/* Mobile-Medium */
+@media only screen and (max-width: 576px) {
+    .loginForm {
+        width: 550px;
+    }
+    
+    .title {
+        justify-content: start;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .title p {
+        font-size: 0.8rem;
+    }
+    
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    .login {
+        padding: 0 10px;
+    }
+
+    .loginText p {
+        font-size: 0.8rem;
+    }
+
+    .inputField input, .inputField select {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .inputField input {
+        width: 100%;
+        font-size: 0.8rem;
+        height: 30px;
+    }
+    
+    .inputField .showPassword {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .showPassword label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.8rem;
+    }
+    
+    .inputField button {
+        height: 30px;
+        font-size: 0.8rem;
+    }
+    
+    .registerLink {
+        font-size: 0.8rem;
+    }
+
+    .loader .spinner {
+        width: 80px;
+        height: 80px;
+        border-width: 10px;
+    }
+
+    .error-msg {
+        font-size: 0.7rem;
+    }
+
+    .successMsg h1 {
+        padding: 24px;
+        font-size: 1.1rem;
+    }
+}
+
+/* Mobile-Small */
+@media only screen and (max-width: 400px) {
+    .loginForm {
+        width: 90%;
+    }
+    
+    .title {
+        justify-content: start;
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .title p {
+        font-size: 0.7rem;
+    }
+    
+    h3 {
+        font-size: 1rem;
+    }
+
+    .login {
+        padding: 0 10px;
+        margin-top: 10px;
+    }
+
+    .loginText p {
+        font-size: 0.7rem;
+    }
+
+    .inputField {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .inputField input, .inputField select {
+        width: 100%;
+        font-size: 0.7rem;
+        height: 30px;
+    }
+    
+    .inputField .showPassword {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .showPassword label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 0.7rem;
+    }
+    
+    .inputField button {
+        height: 28px;
+        font-size: 0.7rem;
+    }
+    
+    .registerLink {
+        font-size: 0.7rem;
+    }
+
+    .loader .spinner {
+        width: 70px;
+        height: 70px;
+        border-width: 8px;
+    }
+
+    .error-msg {
+        font-size: 0.7rem;
+    }
+
+    .successMsg h1 {
+        padding: 20px;
+        font-size: 1rem;
+    }
+}
